@@ -58,8 +58,8 @@
       }
     },
     "com.unity.dt.app-ui": {
-      "version": "2.2.4",
-      "depth": 1,
+      "version": "2.3.4",
+      "depth": 0,
       "source": "registry",
       "dependencies": {
         "com.unity.modules.physics": "1.0.0",
